@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-28T11:38:44+08:00",
- "count": 43,
+ "updated_at": "2026-11-29T10:44:22+08:00",
+ "count": 42,
  "counts": {
-  "cme": 19,
+  "cme": 18,
   "meeting": 24
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 19
+   "count": 18
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -484,26 +484,6 @@
    "source": "台灣泌尿科醫學會 國際會議",
    "url": "https://www.eventscribe.com/2020/WCET2020/",
    "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-11-28",
-   "title": "TUA 11月南區月會",
-   "end_date": "",
-   "time": "13:00 ~ 18:00",
-   "organizer": "台灣泌尿科醫學會、奇美醫院泌尿外科、台灣泌尿腫瘤醫學會",
-   "location": "台南遠東香格里拉B1樓赤崁延平廳",
-   "credits": 2.0,
-   "credits_raw": "泌尿科(2點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/3846",
-   "categories": [
-    "泌尿腫瘤"
-   ],
    "online": false,
    "badges": []
   },
