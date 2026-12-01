@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-30T11:02:24+08:00",
+ "updated_at": "2026-12-01T18:17:52+08:00",
  "count": 52,
  "counts": {
-  "cme": 16,
-  "meeting": 36
+  "cme": 17,
+  "meeting": 35
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 16
+   "count": 17
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -32,7 +32,7 @@
   },
   "台灣泌尿科醫學會 高杏場次": {
    "kind": "meeting",
-   "count": 3
+   "count": 2
   }
  },
  "errors": [],
@@ -225,26 +225,6 @@
    ],
    "online": false,
    "badges": []
-  },
-  {
-   "date": "2025-11-22",
-   "title": "2025 TUA南區月會暨高杏泌尿論壇",
-   "end_date": "",
-   "time": "08:30 ~ 18:00",
-   "organizer": "高雄醫學大學附設高醫岡山醫院泌尿科、奇美醫院泌尿科、高杏泌尿照護協會",
-   "location": "高雄醫學大學附設高醫岡山醫院",
-   "credits": 3.0,
-   "credits_raw": "泌尿科(3點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿科醫學會 高杏場次",
-   "url": "https://eschool.tua.org.tw/conference/3494",
-   "categories": [],
-   "online": false,
-   "badges": [
-    "高杏主辦"
-   ]
   },
   {
    "date": "2025-12-10",
@@ -835,6 +815,26 @@
    "url": "https://eschool.tua.org.tw/conference/3848",
    "categories": [],
    "online": false,
+   "badges": []
+  },
+  {
+   "date": "2026-12-18",
+   "title": "【🎬線上】保「泌」防「跌」Optimizing Prostate Cancer Care: From Treatment Selection to Long-Term Safety",
+   "end_date": "",
+   "time": "19:00 ~ 20:00",
+   "organizer": "台灣拜耳股份有限公司",
+   "location": "線上",
+   "credits": 0.5,
+   "credits_raw": "泌尿科(0.5點)",
+   "credits_pending": false,
+   "region": "線上",
+   "kind": "cme",
+   "source": "台灣泌尿科醫學會",
+   "url": "https://eschool.tua.org.tw/conference/4134",
+   "categories": [
+    "泌尿腫瘤"
+   ],
+   "online": true,
    "badges": []
   },
   {
