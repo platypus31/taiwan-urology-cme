@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-07T10:57:03+08:00",
- "count": 49,
+ "updated_at": "2026-12-08T15:21:25+08:00",
+ "count": 50,
  "counts": {
-  "cme": 14,
+  "cme": 15,
   "meeting": 35
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 14
+   "count": 15
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -953,6 +953,27 @@
    "url": "https://eschool.tua.org.tw/conference/4064",
    "categories": [
     "排尿功能與婦女泌尿"
+   ],
+   "online": false,
+   "badges": []
+  },
+  {
+   "date": "2027-01-09",
+   "title": "泌尿科腎臟移植實作坊",
+   "end_date": "",
+   "time": "08:30 ~ 13:00",
+   "organizer": "林口長庚紀念醫院一般泌尿及腎臟移植科",
+   "location": "長庚大學臨床技能與模擬中心 (桃園市龜山區文化一路259號第二醫學大樓B2)",
+   "credits": 2.0,
+   "credits_raw": "泌尿科(2點)",
+   "credits_pending": false,
+   "region": "北部",
+   "kind": "cme",
+   "source": "台灣泌尿科醫學會",
+   "url": "https://eschool.tua.org.tw/conference/4135",
+   "categories": [
+    "腎臟移植",
+    "教育訓練與研究"
    ],
    "online": false,
    "badges": []
