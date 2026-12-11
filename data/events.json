@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-10T18:03:58+08:00",
- "count": 51,
+ "updated_at": "2026-12-11T19:15:48+08:00",
+ "count": 50,
  "counts": {
-  "cme": 16,
+  "cme": 15,
   "meeting": 35
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 16
+   "count": 15
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -680,24 +680,6 @@
    "kind": "meeting",
    "source": "台灣泌尿科醫學會 國際會議",
    "url": "https://www.eventscribe.com/2020/WCET2020/",
-   "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-10",
-   "title": "TUA 12月蘭陽區季會",
-   "end_date": "",
-   "time": "18:00 ~ 21:10",
-   "organizer": "羅東博愛醫院、TUA",
-   "location": "菊丹料理亭 (宜蘭縣羅東鎮中正北路21號)",
-   "credits": 1.5,
-   "credits_raw": "泌尿科(1.5點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/3852",
    "categories": [],
    "online": false,
    "badges": []
