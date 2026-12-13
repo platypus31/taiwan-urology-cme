@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-12T19:35:35+08:00",
- "count": 50,
+ "updated_at": "2026-12-13T17:21:32+08:00",
+ "count": 48,
  "counts": {
-  "cme": 15,
+  "cme": 13,
   "meeting": 35
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 15
+   "count": 13
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -680,44 +680,6 @@
    "kind": "meeting",
    "source": "台灣泌尿科醫學會 國際會議",
    "url": "https://www.eventscribe.com/2020/WCET2020/",
-   "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-12",
-   "title": "115年器官移植動物實驗訓練營",
-   "end_date": "",
-   "time": "08:00 ~ 16:00",
-   "organizer": "臺中榮民總醫院外科部、泌尿醫學部",
-   "location": "臺中榮民總醫院教學大樓4樓外科臨床技能中心 (台中市西屯區台灣大道4段1650號 )",
-   "credits": 1.5,
-   "credits_raw": "泌尿科(1.5點)",
-   "credits_pending": false,
-   "region": "中部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/4083",
-   "categories": [
-    "腎臟移植"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-12",
-   "title": "TUA 12月北區月會",
-   "end_date": "",
-   "time": "13:30 ~ 16:00",
-   "organizer": "新光醫療財團法人新光吳火獅紀念醫院、TUA",
-   "location": "新光吳火獅紀念醫院 火獅樓 B2 第七會議室",
-   "credits": 1.0,
-   "credits_raw": "泌尿科(1點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/3848",
    "categories": [],
    "online": false,
    "badges": []
