@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T09:58:53+08:00",
- "count": 52,
+ "updated_at": "2026-12-18T09:05:15+08:00",
+ "count": 40,
  "counts": {
   "cme": 14,
-  "meeting": 38
+  "meeting": 26
  },
  "sources": {
   "台灣泌尿科醫學會": {
@@ -24,7 +24,7 @@
   },
   "台灣泌尿內視鏡醫學會": {
    "kind": "meeting",
-   "count": 12
+   "count": 0
   },
   "台灣泌尿腫瘤醫學會": {
    "kind": "meeting",
@@ -35,7 +35,9 @@
    "count": 2
   }
  },
- "errors": [],
+ "errors": [
+  "台灣泌尿內視鏡醫學會：學術活動頁找不到任何日期開頭的連結，來源可能已改版"
+ ],
  "feeds": {
   "cme": {
    "": "cme.ics",
@@ -53,26 +55,6 @@
   }
  },
  "events": [
-  {
-   "date": "2024-12-21",
-   "title": "台灣泌尿內視鏡醫學會學術研討會",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "台北JR東日本大飯店2F牡丹廳",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20241221.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
   {
    "date": "2025-02-22",
    "title": "台灣泌尿腫瘤醫學會年會暨學術演講及2nd PCUC",
@@ -94,26 +76,6 @@
    "badges": []
   },
   {
-   "date": "2025-03-08",
-   "title": "台灣泌尿內視鏡醫學會研討會",
-   "end_date": "",
-   "time": "13:30~18:00",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "台中林酒店 7F 上海廳",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "中部",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20250308.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
    "date": "2025-05-03",
    "title": "第24屆第3次理監事會議",
    "end_date": "",
@@ -128,26 +90,6 @@
    "source": "台灣泌尿科醫學會 理監事會議",
    "url": "https://www.tua.org.tw/tua/tw/latest-news/announcement/2348-2025-calendar",
    "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2025-07-12",
-   "title": "2025年 台灣泌尿內視鏡醫學會年會",
-   "end_date": "2025-07-13",
-   "time": "13:50~17:50",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "嘉義長榮文苑 (二樓 A廳)",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20250712.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
    "online": false,
    "badges": []
   },
@@ -184,86 +126,6 @@
    "source": "台灣泌尿科醫學會 理監事會議",
    "url": "https://www.tua.org.tw/tua/tw/latest-news/announcement/2348-2025-calendar",
    "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2025-09-06",
-   "title": "2025年健康台灣 Health Taiw",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20250906.html",
-   "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2025-09-20",
-   "title": "台灣泌尿內視鏡暨尿路結石委員會秋季研討會",
-   "end_date": "",
-   "time": "12:50~17:00",
-   "organizer": "台灣泌尿內視鏡醫學會、尿路結石委員會",
-   "location": "台北六福萬怡酒店 7F 風光廳",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20250920.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2025-12-10",
-   "title": "基隆長庚醫院民眾衛教活動-了解微創攝護腺拉開手術最新治療資訊",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20251210agenda.pdf",
-   "categories": [
-    "泌尿腫瘤",
-    "機器手臂與微創"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2025-12-13",
-   "title": "台灣泌尿內視鏡醫學會暨進階達文西腹腔鏡手術討論會",
-   "end_date": "",
-   "time": "08:50~18:30",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "高雄漢來大飯店 會展廳",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20251213.html",
-   "categories": [
-    "結石與內視鏡",
-    "機器手臂與微創"
-   ],
    "online": false,
    "badges": []
   },
@@ -346,26 +208,6 @@
    "badges": []
   },
   {
-   "date": "2026-04-18",
-   "title": "台灣泌尿內視鏡醫學會",
-   "end_date": "",
-   "time": "13:00~18:00",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "長庚國際會議中心2樓 討論室A、D",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20260418.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
    "date": "2026-06-06",
    "title": "TAASM 115年度第十二屆第1次會員大會暨第57次學術演講會",
    "end_date": "2026-06-07",
@@ -387,46 +229,6 @@
     "有錄影",
     "高杏協辦"
    ]
-  },
-  {
-   "date": "2026-06-27",
-   "title": "台灣泌尿內視鏡醫學會年會",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/20260627.jpg",
-   "categories": [
-    "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-07-25",
-   "title": "泌尿腫瘤夏季研討會",
-   "end_date": "2026-07-26",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/news/0725-26.pdf",
-   "categories": [
-    "泌尿腫瘤"
-   ],
-   "online": false,
-   "badges": []
   },
   {
    "date": "2026-08-01",
@@ -481,26 +283,6 @@
    "source": "台灣泌尿科醫學會 理監事會議",
    "url": "https://www.tua.org.tw/tua/tw/latest-news/announcement/2599-2026-calendar",
    "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-10-03",
-   "title": "TEA Urolithiasis Symposium",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/Academic%20activities.html",
-   "categories": [
-    "結石與內視鏡"
-   ],
    "online": false,
    "badges": []
   },
@@ -632,27 +414,6 @@
    "kind": "cme",
    "source": "台灣泌尿科醫學會",
    "url": "https://eschool.tua.org.tw/conference/4112",
-   "categories": [
-    "結石與內視鏡",
-    "機器手臂與微創"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "台灣泌尿內視鏡醫學會暨進階達文西腹腔鏡手術討論會",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "其他",
-   "kind": "meeting",
-   "source": "台灣泌尿內視鏡醫學會",
-   "url": "https://www.tea2024.org.tw/Academic%20activities.html",
    "categories": [
     "結石與內視鏡",
     "機器手臂與微創"
