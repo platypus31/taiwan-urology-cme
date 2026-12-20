@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-19T08:58:36+08:00",
- "count": 49,
+ "updated_at": "2026-12-20T08:15:49+08:00",
+ "count": 45,
  "counts": {
-  "cme": 11,
+  "cme": 7,
   "meeting": 38
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 11
+   "count": 7
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -499,83 +499,6 @@
    "url": "https://www.tea2024.org.tw/Academic%20activities.html",
    "categories": [
     "結石與內視鏡"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "115年疝氣醫學會冬季研習會Taiwan Hernia Society Winter Workshop",
-   "end_date": "",
-   "time": "10:00 ~ 17:00",
-   "organizer": "台灣疝氣醫學會、亞東紀念醫院",
-   "location": "亞東紀念醫院 B1媒體中心(新北市板橋區南雅南路二段21號)",
-   "credits": 2.0,
-   "credits_raw": "泌尿科(2點)",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/4107",
-   "categories": [
-    "教育訓練與研究"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "TUA 12月中區季會",
-   "end_date": "",
-   "time": "13:00 ~ 17:30",
-   "organizer": "彰化基督教醫院、TUA",
-   "location": "彰化基督教醫院二期11樓連瑪玉學術講堂(彰化市南校街135號)",
-   "credits": 2.0,
-   "credits_raw": "泌尿科(2點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "中部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/3850",
-   "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "TUA 12月南區月會",
-   "end_date": "",
-   "time": "12:00 ~ 18:00",
-   "organizer": "高雄長庚醫院、TUA",
-   "location": "H2O 水京棧國際酒店",
-   "credits": 2.0,
-   "credits_raw": "泌尿科(2點)、外科積分(申請中)",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/3853",
-   "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-12-19",
-   "title": "台灣泌尿內視鏡醫學會暨進階達文西腹腔鏡手術討論會",
-   "end_date": "",
-   "time": "08:50 ~ 12:00",
-   "organizer": "台灣泌尿內視鏡醫學會",
-   "location": "H2O 水京棧國際酒店 (高雄市鼓山區明華路366號)",
-   "credits": 1.5,
-   "credits_raw": "泌尿科(1.5點)",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "cme",
-   "source": "台灣泌尿科醫學會",
-   "url": "https://eschool.tua.org.tw/conference/4112",
-   "categories": [
-    "結石與內視鏡",
-    "機器手臂與微創"
    ],
    "online": false,
    "badges": []
