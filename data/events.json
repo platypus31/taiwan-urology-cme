@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-28T09:48:45+08:00",
- "count": 43,
+ "updated_at": "2026-12-29T12:04:40+08:00",
+ "count": 44,
  "counts": {
-  "cme": 6,
+  "cme": 7,
   "meeting": 37
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 6
+   "count": 7
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -559,6 +559,24 @@
    "kind": "cme",
    "source": "台灣泌尿科醫學會",
    "url": "https://eschool.tua.org.tw/conference/4138",
+   "categories": [],
+   "online": false,
+   "badges": []
+  },
+  {
+   "date": "2027-01-15",
+   "title": "台灣外科醫學會: 高屏區月會",
+   "end_date": "",
+   "time": "13:30 ~ 16:00",
+   "organizer": "屏基醫療財團法人屏東基督教醫院 外科",
+   "location": "屏東基督教醫院 約翰大樓6F-簡報室",
+   "credits": 0.5,
+   "credits_raw": "泌尿科(0.5點)",
+   "credits_pending": false,
+   "region": "南部",
+   "kind": "cme",
+   "source": "台灣泌尿科醫學會",
+   "url": "https://eschool.tua.org.tw/conference/4139",
    "categories": [],
    "online": false,
    "badges": []
