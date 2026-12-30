@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-29T12:04:40+08:00",
- "count": 44,
+ "updated_at": "2026-12-30T10:20:14+08:00",
+ "count": 46,
  "counts": {
-  "cme": 7,
+  "cme": 9,
   "meeting": 37
  },
  "sources": {
   "台灣泌尿科醫學會": {
    "kind": "cme",
-   "count": 7
+   "count": 9
   },
   "台灣泌尿科醫學會 年會／半年會": {
    "kind": "meeting",
@@ -41,7 +41,8 @@
    "": "cme.ics",
    "北部": "cme-north.ics",
    "中部": "cme-central.ics",
-   "南部": "cme-south.ics"
+   "南部": "cme-south.ics",
+   "線上": "cme-online.ics"
   },
   "meeting": {
    "": "meeting.ics",
@@ -672,6 +673,42 @@
    "categories": [
     "泌尿腫瘤"
    ],
+   "online": false,
+   "badges": []
+  },
+  {
+   "date": "2027-02-20",
+   "title": "TUA 2月北區月會",
+   "end_date": "",
+   "time": "13:00 ~ 16:00",
+   "organizer": "國泰醫院、TUA",
+   "location": "國泰綜合醫院總院 7 樓視訊會議室 (台北市大安區仁愛路四段 280 號 7F)",
+   "credits": 1.0,
+   "credits_raw": "泌尿科(1點)、外科積分(申請中)",
+   "credits_pending": false,
+   "region": "線上",
+   "kind": "cme",
+   "source": "台灣泌尿科醫學會",
+   "url": "https://eschool.tua.org.tw/conference/4141",
+   "categories": [],
+   "online": true,
+   "badges": []
+  },
+  {
+   "date": "2027-02-20",
+   "title": "TUA 2月南區月會",
+   "end_date": "",
+   "time": "13:55 ~ 18:00",
+   "organizer": "高雄榮總、TUA",
+   "location": "高雄榮總 第二會議室",
+   "credits": 1.5,
+   "credits_raw": "泌尿科(1.5點)、外科積分(申請中)",
+   "credits_pending": false,
+   "region": "南部",
+   "kind": "cme",
+   "source": "台灣泌尿科醫學會",
+   "url": "https://eschool.tua.org.tw/conference/4143",
+   "categories": [],
    "online": false,
    "badges": []
   },

@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:taiwan-urology-cme-59c6f505621ff88acf75c5ecb0fe8b8398ffedaa
-DTSTAMP:20261229T040440Z
+DTSTAMP:20261230T022014Z
 DTSTART;TZID=Asia/Taipei:20270115T133000
 DTEND;TZID=Asia/Taipei:20270115T160000
 SUMMARY:台灣外科醫學會: 高屏區月會
@@ -30,7 +30,7 @@ DESCRIPTION:主辦：屏基醫療財團法人屏東基督教醫院 外科\n
 END:VEVENT
 BEGIN:VEVENT
 UID:taiwan-urology-cme-8b3d216e970023756898444f178a3d8b1e6f0fc4
-DTSTAMP:20261229T040440Z
+DTSTAMP:20261230T022014Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270124
 SUMMARY:EAU Endourology Taiwan Masterclass 2027
@@ -40,5 +40,17 @@ DESCRIPTION:主辦：歐洲泌尿科醫學會 (EAU)\n積分：泌尿科(5
  點)、外科積分(2點)\n簡章與報名：https://eschool.tua.org.tw/co
  nference/4109\n（時間為整天，實際起訖請看主辦單位公告
  ）
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwan-urology-cme-0a13ebfd86c05e2b07641700d4962152baf9dc38
+DTSTAMP:20261230T022014Z
+DTSTART;TZID=Asia/Taipei:20270220T135500
+DTEND;TZID=Asia/Taipei:20270220T180000
+SUMMARY:TUA 2月南區月會
+LOCATION:高雄榮總 第二會議室
+URL:https://eschool.tua.org.tw/conference/4143
+DESCRIPTION:主辦：高雄榮總、TUA\n積分：泌尿科(1.5點)、外
+ 科積分(申請中)\n簡章與報名：https://eschool.tua.org.tw/confere
+ nce/4143
 END:VEVENT
 END:VCALENDAR
