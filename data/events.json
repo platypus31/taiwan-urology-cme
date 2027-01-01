@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T10:01:50+08:00",
- "count": 46,
+ "updated_at": "2027-01-01T10:19:33+08:00",
+ "count": 45,
  "counts": {
   "cme": 9,
-  "meeting": 37
+  "meeting": 36
  },
  "sources": {
   "台灣泌尿科醫學會": {
@@ -32,7 +32,7 @@
   },
   "台灣泌尿科醫學會 高杏場次": {
    "kind": "meeting",
-   "count": 2
+   "count": 1
   }
  },
  "errors": [],
@@ -246,28 +246,6 @@
    ],
    "online": false,
    "badges": []
-  },
-  {
-   "date": "2025-12-20",
-   "title": "114年疝氣醫學會冬季研習會aiwan Hernia Society Summer Workshop",
-   "end_date": "",
-   "time": "13:30 ~ 16:40",
-   "organizer": "台灣疝氣醫學會、高雄醫學大學附設中和紀念醫院泌尿外科",
-   "location": "高雄醫學大學附設中和紀念醫院 第三講堂(80756高雄市三民區自由一路100號)",
-   "credits": 1.5,
-   "credits_raw": "泌尿科(1.5點)",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿科醫學會 高杏場次",
-   "url": "https://eschool.tua.org.tw/conference/3779",
-   "categories": [
-    "教育訓練與研究"
-   ],
-   "online": false,
-   "badges": [
-    "高杏協辦"
-   ]
   },
   {
    "date": "2026-01-24",
