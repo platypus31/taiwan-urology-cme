@@ -17,21 +17,8 @@ TZNAME:CST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:taiwan-urology-cme-a11fdcfea948a61ed02930f216fd9c295d069a44
-DTSTAMP:20270101T021933Z
-DTSTART;VALUE=DATE:20250222
-DTEND;VALUE=DATE:20250224
-SUMMARY:台灣泌尿腫瘤醫學會年會暨學術演講及2nd PCUC
-LOCATION:高雄日航酒店3F宴會廳(高雄市前鎮區林森四路268號
- 3F)
-URL:https://tuoa.org.tw/info_detail.php?p=17
-DESCRIPTION:主辦：台灣泌尿腫瘤醫學會\n簡章與報名：https:/
- /tuoa.org.tw/info_detail.php?p=17\n（時間為整天，實際起訖請看
- 主辦單位公告）
-END:VEVENT
-BEGIN:VEVENT
 UID:taiwan-urology-cme-f842fce55de7fb8bf23954afce27bbf1531402ea
-DTSTAMP:20270101T021933Z
+DTSTAMP:20270102T021951Z
 DTSTART;VALUE=DATE:20250712
 DTEND;VALUE=DATE:20250714
 SUMMARY:2025年 台灣泌尿內視鏡醫學會年會
@@ -43,7 +30,7 @@ DESCRIPTION:主辦：台灣泌尿內視鏡醫學會\n簡章與報名：http
 END:VEVENT
 BEGIN:VEVENT
 UID:taiwan-urology-cme-197231723eb7a8174fe544ef15b3a6ebc29f6119
-DTSTAMP:20270101T021933Z
+DTSTAMP:20270102T021951Z
 DTSTART;TZID=Asia/Taipei:20251213T085000
 DTEND;TZID=Asia/Taipei:20251213T183000
 SUMMARY:台灣泌尿內視鏡醫學會暨進階達文西腹腔鏡手術討
@@ -55,7 +42,7 @@ DESCRIPTION:主辦：台灣泌尿內視鏡醫學會\n簡章與報名：http
 END:VEVENT
 BEGIN:VEVENT
 UID:taiwan-urology-cme-fbab710b45652d3ca546627680096340c40f3eaf
-DTSTAMP:20270101T021933Z
+DTSTAMP:20270102T021951Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260608
 SUMMARY:TAASM 115年度第十二屆第1次會員大會暨第57次學術演
@@ -67,19 +54,5 @@ DESCRIPTION:主辦：台灣男性學暨性醫學醫學會、高雄大學附
  設中和紀念醫院\n積分：泌尿科(5點)\n簡章與報名：https:/
  /eschool.tua.org.tw/conference/3998\n（時間為整天，實際起訖請
  看主辦單位公告）
-END:VEVENT
-BEGIN:VEVENT
-UID:taiwan-urology-cme-833b0488ac9d347a5f690d18692b76998fdbe63f
-DTSTAMP:20270101T021933Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:2027台灣泌尿腫瘤醫學會年會暨第四屆PCUC 第九屆理
- 監事選舉
-LOCATION:高雄洲際酒店三樓宴會廳 (高雄市前鎮區意誠里新
- 光路33號3F)
-URL:https://tuoa.org.tw/info_detail.php?p=19
-DESCRIPTION:主辦：台灣泌尿腫瘤醫學會\n簡章與報名：https:/
- /tuoa.org.tw/info_detail.php?p=19\n（時間為整天，實際起訖請看
- 主辦單位公告）
 END:VEVENT
 END:VCALENDAR

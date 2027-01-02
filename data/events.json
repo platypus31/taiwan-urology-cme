@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T10:19:33+08:00",
- "count": 45,
+ "updated_at": "2027-01-02T10:19:51+08:00",
+ "count": 41,
  "counts": {
   "cme": 9,
-  "meeting": 36
+  "meeting": 32
  },
  "sources": {
   "台灣泌尿科醫學會": {
@@ -28,14 +28,16 @@
   },
   "台灣泌尿腫瘤醫學會": {
    "kind": "meeting",
-   "count": 4
+   "count": 0
   },
   "台灣泌尿科醫學會 高杏場次": {
    "kind": "meeting",
    "count": 1
   }
  },
- "errors": [],
+ "errors": [
+  "台灣泌尿腫瘤醫學會：GET https://tuoa.org.tw/info.php 失敗: HTTPSConnectionPool(host='tuoa.org.tw', port=443): Max retries exceeded with url: /info.php (Caused by NewConnectionError(\"HTTPSConnection(host='tuoa.org.tw', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+ ],
  "feeds": {
   "cme": {
    "": "cme.ics",
@@ -53,26 +55,6 @@
   }
  },
  "events": [
-  {
-   "date": "2025-02-22",
-   "title": "台灣泌尿腫瘤醫學會年會暨學術演講及2nd PCUC",
-   "end_date": "2025-02-23",
-   "time": "",
-   "organizer": "台灣泌尿腫瘤醫學會",
-   "location": "高雄日航酒店3F宴會廳(高雄市前鎮區林森四路268號3F)",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿腫瘤醫學會",
-   "url": "https://tuoa.org.tw/info_detail.php?p=17",
-   "categories": [
-    "泌尿腫瘤"
-   ],
-   "online": false,
-   "badges": []
-  },
   {
    "date": "2025-03-08",
    "title": "台灣泌尿內視鏡醫學會研討會",
@@ -266,26 +248,6 @@
    "badges": []
   },
   {
-   "date": "2026-01-31",
-   "title": "台灣泌尿腫瘤醫學會年會暨3rd PCUC",
-   "end_date": "2026-02-01",
-   "time": "",
-   "organizer": "台灣泌尿腫瘤醫學會",
-   "location": "臺北文創大樓六樓多功能廳D+E",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "meeting",
-   "source": "台灣泌尿腫瘤醫學會",
-   "url": "https://tuoa.org.tw/info_detail.php?p=18",
-   "categories": [
-    "泌尿腫瘤"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
    "date": "2026-04-11",
    "title": "第24屆第6次理監事會議",
    "end_date": "",
@@ -380,26 +342,6 @@
    "kind": "meeting",
    "source": "台灣泌尿內視鏡醫學會",
    "url": "https://www.tea2024.org.tw/news/0725-26.pdf",
-   "categories": [
-    "泌尿腫瘤"
-   ],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2026-08-01",
-   "title": "台灣泌尿腫瘤醫學會半年會暨學術研討會",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿腫瘤醫學會",
-   "location": "長庚國際會議中心3F國際會議廳 (桃園市龜山區復興街7號3樓)",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "北部",
-   "kind": "meeting",
-   "source": "台灣泌尿腫瘤醫學會",
-   "url": "https://tuoa.org.tw/info_detail.php?p=14",
    "categories": [
     "泌尿腫瘤"
    ],
@@ -631,26 +573,6 @@
    "source": "台灣泌尿科醫學會",
    "url": "https://eschool.tua.org.tw/conference/4137",
    "categories": [],
-   "online": false,
-   "badges": []
-  },
-  {
-   "date": "2027-02-20",
-   "title": "2027台灣泌尿腫瘤醫學會年會暨第四屆PCUC 第九屆理監事選舉",
-   "end_date": "",
-   "time": "",
-   "organizer": "台灣泌尿腫瘤醫學會",
-   "location": "高雄洲際酒店三樓宴會廳 (高雄市前鎮區意誠里新光路33號3F)",
-   "credits": null,
-   "credits_raw": "",
-   "credits_pending": false,
-   "region": "南部",
-   "kind": "meeting",
-   "source": "台灣泌尿腫瘤醫學會",
-   "url": "https://tuoa.org.tw/info_detail.php?p=19",
-   "categories": [
-    "泌尿腫瘤"
-   ],
    "online": false,
    "badges": []
   },
